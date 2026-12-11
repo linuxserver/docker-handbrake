@@ -105,8 +105,8 @@ gupnp                                          1:1.6.10-1                  alpm
 gupnp-igd                                      1.6.0-2                     alpm                           
 gvfs                                           1.62.0-3                    alpm                           
 gzip                                           1.15-1                      alpm                           
-handbrake                                      1.11.2-1                    alpm                           
-handbrake-cli                                  1.11.2-1                    alpm                           
+handbrake                                      1.11.2-2                    alpm                           
+handbrake-cli                                  1.11.2-2                    alpm                           
 harfbuzz                                       15.2.0-1                    alpm                           
 hicolor-icon-theme                             0.18-1                      alpm                           
 highway                                        1.4.0-1                     alpm                           
